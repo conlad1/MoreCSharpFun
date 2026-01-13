@@ -1,0 +1,14 @@
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\bin\Debug\net10.0\MoreCSharpFun.exe
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\bin\Debug\net10.0\MoreCSharpFun.deps.json
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\bin\Debug\net10.0\MoreCSharpFun.runtimeconfig.json
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\bin\Debug\net10.0\MoreCSharpFun.dll
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\bin\Debug\net10.0\MoreCSharpFun.pdb
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\obj\Debug\net10.0\MoreCSharpFun.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\obj\Debug\net10.0\MoreCSharpFun.AssemblyInfoInputs.cache
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\obj\Debug\net10.0\MoreCSharpFun.AssemblyInfo.cs
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\obj\Debug\net10.0\MoreCSharpFun.csproj.CoreCompileInputs.cache
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\obj\Debug\net10.0\MoreCSharpFun.dll
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\obj\Debug\net10.0\refint\MoreCSharpFun.dll
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\obj\Debug\net10.0\MoreCSharpFun.pdb
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\obj\Debug\net10.0\MoreCSharpFun.genruntimeconfig.cache
+C:\Users\cbrad\RiderProjects\MoreCSharpFun\obj\Debug\net10.0\ref\MoreCSharpFun.dll
