@@ -12,5 +12,6 @@ class Program
         name = System.Console.ReadLine();
 
         ps.PrintName();
+        System.Console.WriteLine("Print Succes");
     }
 }
